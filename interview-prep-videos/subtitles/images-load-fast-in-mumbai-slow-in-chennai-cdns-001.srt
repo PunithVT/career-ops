@@ -1,0 +1,235 @@
+1
+00:00:00,185 --> 00:00:01,381
+Your photo loads in eighty
+
+2
+00:00:01,424 --> 00:00:02,720
+milliseconds in Mumbai
+
+3
+00:00:02,773 --> 00:00:04,599
+but takes nine hundred in Chennai
+
+4
+00:00:04,645 --> 00:00:05,095
+so why?
+
+5
+00:00:05,225 --> 00:00:05,833
+Think
+
+6
+00:00:05,833 --> 00:00:07,120
+three two
+
+7
+00:00:07,207 --> 00:00:07,607
+one
+
+8
+00:00:07,607 --> 00:00:08,564
+Most freshers say
+
+9
+00:00:08,717 --> 00:00:10,199
+just compress the image
+
+10
+00:00:10,233 --> 00:00:11,381
+and that's where you get caught
+
+11
+00:00:11,959 --> 00:00:13,260
+Then why's Mumbai fast
+
+12
+00:00:13,287 --> 00:00:13,651
+boss?
+
+13
+00:00:13,651 --> 00:00:15,347
+Picture your only warehouse
+
+14
+00:00:15,381 --> 00:00:16,268
+the origin
+
+15
+00:00:16,292 --> 00:00:17,103
+in America
+
+16
+00:00:17,138 --> 00:00:18,703
+while Mumbai has a local copy
+
+17
+00:00:18,753 --> 00:00:19,203
+nearby
+
+18
+00:00:19,294 --> 00:00:20,094
+But arre
+
+19
+00:00:20,123 --> 00:00:21,625
+every Chennai order goes all the
+
+20
+00:00:21,642 --> 00:00:22,320
+way to America
+
+21
+00:00:22,494 --> 00:00:24,512
+That local warehouse is a CDN
+
+22
+00:00:24,553 --> 00:00:26,216
+edge so you open one in
+
+23
+00:00:26,268 --> 00:00:26,718
+Chennai
+
+24
+00:00:26,860 --> 00:00:28,651
+The first order's a cache miss
+
+25
+00:00:28,697 --> 00:00:30,320
+so it fetches from America once
+
+26
+00:00:30,390 --> 00:00:31,451
+and keeps a copy
+
+27
+00:00:31,451 --> 00:00:32,842
+Then the next customer is a
+
+28
+00:00:32,888 --> 00:00:33,468
+cache hit
+
+29
+00:00:33,553 --> 00:00:34,790
+straight off the shelf
+
+30
+00:00:34,790 --> 00:00:36,015
+So you cache everything on the
+
+31
+00:00:36,112 --> 00:00:36,564
+CDN?
+
+32
+00:00:36,686 --> 00:00:38,512
+Careful here's the real trap
+
+33
+00:00:38,512 --> 00:00:39,903
+Rahul orders a tee with his
+
+34
+00:00:39,959 --> 00:00:41,538
+name and the warehouse copies his
+
+35
+00:00:41,607 --> 00:00:42,094
+cart
+
+36
+00:00:42,731 --> 00:00:44,303
+Then Priya gets Rahul's tee
+
+37
+00:00:44,303 --> 00:00:46,268
+because a shared cache served his
+
+38
+00:00:46,310 --> 00:00:46,825
+cart yaar
+
+39
+00:00:46,981 --> 00:00:48,199
+After your upload
+
+40
+00:00:48,242 --> 00:00:49,920
+Chennai shows the old photo
+
+41
+00:00:49,967 --> 00:00:50,825
+is that edge broken
+
+42
+00:00:50,999 --> 00:00:51,642
+or working?
+
+43
+00:00:51,781 --> 00:00:52,999
+Tell me in the comments first
+
+44
+00:00:53,155 --> 00:00:53,833
+It's working
+
+45
+00:00:53,886 --> 00:00:55,538
+bhai the edge keeps the old
+
+46
+00:00:55,619 --> 00:00:57,277
+stock till its TTL runs out
+
+47
+00:00:57,468 --> 00:00:58,286
+Purge it
+
+48
+00:00:58,309 --> 00:00:59,051
+or better
+
+49
+00:00:59,111 --> 00:01:01,694
+rename it product.v2.jpg
+
+50
+00:01:01,694 --> 00:01:02,425
+a new key
+
+51
+00:01:02,581 --> 00:01:03,851
+and point the page there
+
+52
+00:01:04,025 --> 00:01:04,842
+So say this
+
+53
+00:01:04,964 --> 00:01:06,773
+images on the CDN with versioned
+
+54
+00:01:06,831 --> 00:01:09,103
+names personal pages kept private
+
+55
+00:01:09,103 --> 00:01:10,807
+and new names for updates
+
+56
+00:01:10,929 --> 00:01:13,065
+Tomorrow you get twenty guesses to
+
+57
+00:01:13,107 --> 00:01:15,347
+find one number in ten lakh
+
+58
+00:01:15,471 --> 00:01:16,042
+so how?
+
+59
+00:01:16,042 --> 00:01:17,420
+Follow so you're ready
